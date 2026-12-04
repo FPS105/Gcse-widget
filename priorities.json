@@ -1,6 +1,6 @@
 {
   "examDate": "2027-05-10",
-  "updated": "2026-11-24",
+  "updated": "2026-12-04",
   "priorities": [
     {
       "subject": "Biology",
@@ -9,12 +9,12 @@
     },
     {
       "subject": "Business",
-      "topic": "Theme 2 application",
+      "topic": "Case details + conclusion",
       "color": "#D6A58D"
     },
     {
       "subject": "History",
-      "topic": "Conflict & Tension",
+      "topic": "Plan + apply evidence",
       "color": "#E1B579"
     }
   ]
